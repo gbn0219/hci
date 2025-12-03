@@ -7,4 +7,4 @@
     - 改变 NEW_LL 线性组件集合的属性（此处修改的是 x 坐标）
     - 删除 NEW_ICON 组件
     - 删除 NEW_LL 线性组件集合
-- 对应的演示视频见 video/demo.mp3
+- 对应的演示视频见 demo/demo.mp3
