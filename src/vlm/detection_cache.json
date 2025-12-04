@@ -1,0 +1,5611 @@
+{
+  "0.033": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2514,
+            1338,
+            3660,
+            1890
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1884,
+            1278,
+            2112,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1290,
+            1272,
+            1500,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            150,
+            1248,
+            1170,
+            1794
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1170,
+            390,
+            1434
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1518,
+            1248,
+            1644,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1110,
+            1254,
+            1290,
+            1380
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1644,
+            1302,
+            1758,
+            1500
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1734,
+            1302,
+            1866,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1608,
+            1302,
+            1704,
+            1530
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3510,
+            1332,
+            3588,
+            1554
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3600,
+            1332,
+            3696,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3696,
+            1338,
+            3786,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3756,
+            1344,
+            3840,
+            1596
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            894,
+            504,
+            1074,
+            900
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "0.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2562,
+            1350,
+            3738,
+            1914
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1908,
+            1284,
+            2142,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1248,
+            1284,
+            1488,
+            1464
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1098,
+            1266,
+            1290,
+            1434
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            942,
+            1254,
+            1080,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            840,
+            1236,
+            984,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1218,
+            924,
+            1920
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1542,
+            1248,
+            1644,
+            1524
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1638,
+            1260,
+            1758,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1788,
+            1248,
+            1932,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1842,
+            1248,
+            1956,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3696,
+            1284,
+            3840,
+            1608
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            750,
+            396,
+            936,
+            834
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "0.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2562,
+            1338,
+            3768,
+            1890
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1200,
+            2154,
+            2112
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1638,
+            1296,
+            1788,
+            1566
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1770,
+            1302,
+            1884,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1884,
+            1296,
+            2010,
+            1638
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            588,
+            282,
+            804,
+            774
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "1.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2574,
+            1338,
+            3768,
+            1902
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1230,
+            246,
+            1602
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1074,
+            1284,
+            1422,
+            1512
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1416,
+            1278,
+            1638,
+            1488
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1770,
+            1272,
+            1950,
+            1440
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1908,
+            1278,
+            2148,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2904,
+            1182,
+            3246,
+            1386
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            510,
+            1242,
+            798,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            882,
+            1266,
+            1050,
+            1440
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            804,
+            1260,
+            930,
+            1404
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            708,
+            1260,
+            852,
+            1404
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1662,
+            1242,
+            1806,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1974,
+            1308,
+            2118,
+            1446
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1668,
+            1284,
+            1788,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1968,
+            1302,
+            2124,
+            1668
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1770,
+            1302,
+            1872,
+            1626
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1698,
+            1248,
+            1788,
+            1500
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3300,
+            1266,
+            3384,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3432,
+            1266,
+            3498,
+            1398
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            354,
+            120,
+            642,
+            684
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "1.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2550,
+            1326,
+            3720,
+            1884
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            954,
+            1248,
+            1362,
+            1578
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            606,
+            1248,
+            918,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            126,
+            1242,
+            654,
+            1620
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1380,
+            1242,
+            1608,
+            1392
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1212,
+            234,
+            1620
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1722,
+            1248,
+            1854,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1944,
+            1284,
+            2082,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2052,
+            1284,
+            2202,
+            1692
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1758,
+            1266,
+            1896,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1872,
+            1284,
+            1992,
+            1644
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            162,
+            0,
+            438,
+            564
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "1.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            702,
+            1260,
+            1320,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2544,
+            1332,
+            3654,
+            1848
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            72,
+            1230,
+            492,
+            1668
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            450,
+            1242,
+            786,
+            1494
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1272,
+            1242,
+            1626,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            948,
+            1230,
+            1152,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2850,
+            1206,
+            3348,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1770,
+            1272,
+            1848,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3528,
+            1350,
+            3798,
+            1512
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1758,
+            1290,
+            1920,
+            1632
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2010,
+            1284,
+            2142,
+            1656
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2124,
+            1290,
+            2298,
+            1722
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1914,
+            1290,
+            2022,
+            1638
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2364,
+            1296,
+            2430,
+            1440
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2508,
+            1296,
+            2562,
+            1428
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            0,
+            0,
+            192,
+            486
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "2.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            348,
+            1278,
+            1224,
+            1776
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1242,
+            1242,
+            1410,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1410,
+            1260,
+            1602,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1758,
+            1278,
+            1854,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1932,
+            1272,
+            2190,
+            1452
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2514,
+            1338,
+            3600,
+            1836
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2958,
+            1176,
+            3438,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1302,
+            198,
+            1728
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            282,
+            1266,
+            690,
+            1494
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1824,
+            1290,
+            1950,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1974,
+            1284,
+            2088,
+            1560
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2064,
+            1290,
+            2232,
+            1668
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2202,
+            1290,
+            2382,
+            1782
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2298,
+            1296,
+            2424,
+            1716
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3426,
+            1266,
+            3534,
+            1524
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3504,
+            1272,
+            3600,
+            1506
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3588,
+            1272,
+            3684,
+            1500
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "2.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1338,
+            696,
+            2004
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            564,
+            1248,
+            1080,
+            1512
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1224,
+            1242,
+            1500,
+            1470
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1518,
+            1242,
+            1608,
+            1386
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1908,
+            1242,
+            2100,
+            1440
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2466,
+            1308,
+            3522,
+            1818
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3054,
+            1188,
+            3480,
+            1410
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1932,
+            1284,
+            2040,
+            1602
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2034,
+            1302,
+            2160,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2208,
+            1290,
+            2370,
+            1668
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2322,
+            1290,
+            2460,
+            1668
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2418,
+            1284,
+            2634,
+            1878
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2856,
+            1224,
+            2940,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3504,
+            1278,
+            3606,
+            1626
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "3.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1254,
+            450,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            408,
+            1260,
+            1002,
+            1578
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1158,
+            1242,
+            1452,
+            1506
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1500,
+            1260,
+            1620,
+            1404
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1908,
+            1266,
+            2070,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2664,
+            1308,
+            3450,
+            1806
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3066,
+            1182,
+            3474,
+            1428
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1956,
+            1272,
+            2094,
+            1518
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2094,
+            1272,
+            2238,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2310,
+            1290,
+            2448,
+            1704
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2370,
+            1272,
+            2520,
+            1686
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2496,
+            1272,
+            2748,
+            1938
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3438,
+            1290,
+            3570,
+            1680
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "3.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1224,
+            246,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            138,
+            1260,
+            882,
+            1620
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1032,
+            1254,
+            1404,
+            1536
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1488,
+            1254,
+            1626,
+            1404
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1722,
+            1254,
+            1800,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1878,
+            1266,
+            2046,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2520,
+            1302,
+            3432,
+            1782
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3030,
+            1170,
+            3480,
+            1458
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2040,
+            1254,
+            2160,
+            1518
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2148,
+            1248,
+            2298,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2328,
+            1272,
+            2508,
+            1698
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2544,
+            1284,
+            2706,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2562,
+            1284,
+            2820,
+            1962
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3396,
+            1302,
+            3570,
+            1656
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "3.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1278,
+            768,
+            1674
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            870,
+            1260,
+            1332,
+            1602
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1338,
+            1254,
+            1440,
+            1374
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1470,
+            1260,
+            1620,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1884,
+            1260,
+            2034,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2490,
+            1302,
+            3372,
+            1722
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3084,
+            1176,
+            3528,
+            1428
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2160,
+            1272,
+            2256,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2118,
+            1266,
+            2190,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2394,
+            1290,
+            2538,
+            1686
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2634,
+            1290,
+            3030,
+            2022
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2784,
+            1248,
+            2892,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2856,
+            1266,
+            2976,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3330,
+            1290,
+            3528,
+            1650
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "4.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1266,
+            588,
+            1776
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            582,
+            1260,
+            1284,
+            1698
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1410,
+            1290,
+            1602,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1344,
+            1260,
+            1452,
+            1368
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1860,
+            1260,
+            1998,
+            1368
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2490,
+            1308,
+            3138,
+            1740
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3078,
+            1182,
+            3570,
+            1482
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2250,
+            1284,
+            2394,
+            1686
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2478,
+            1302,
+            2598,
+            1728
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2898,
+            1302,
+            3150,
+            2058
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3072,
+            1302,
+            3384,
+            1890
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3312,
+            1284,
+            3480,
+            1632
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2136,
+            1284,
+            2226,
+            1518
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "4.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            60,
+            1278,
+            1164,
+            1890
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1236,
+            342,
+            1692
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1086,
+            1248,
+            1320,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1392,
+            1248,
+            1602,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1872,
+            1272,
+            2004,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2568,
+            1308,
+            3180,
+            1710
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3138,
+            1206,
+            3564,
+            1458
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2250,
+            1266,
+            2430,
+            1686
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2508,
+            1284,
+            2700,
+            1770
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3048,
+            1308,
+            3396,
+            2082
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3282,
+            1296,
+            3528,
+            1944
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "5.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            936,
+            1254,
+            1248,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1302,
+            1266,
+            1572,
+            1464
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1854,
+            1266,
+            1968,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2478,
+            1284,
+            3204,
+            1710
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3102,
+            1182,
+            3612,
+            1464
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1224,
+            282,
+            1470
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2400,
+            1284,
+            2538,
+            1692
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2760,
+            1248,
+            2910,
+            1788
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3228,
+            1284,
+            3408,
+            1686
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3522,
+            1302,
+            3834,
+            2088
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "5.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            834,
+            1248,
+            1206,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1248,
+            1254,
+            1536,
+            1488
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2418,
+            1296,
+            3186,
+            1692
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3126,
+            1182,
+            3588,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1848,
+            1260,
+            1962,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            84,
+            1254,
+            348,
+            1446
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2460,
+            1266,
+            2676,
+            1722
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2880,
+            1296,
+            3084,
+            1818
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3192,
+            1272,
+            3408,
+            1704
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3684,
+            1368,
+            3840,
+            2082
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            30,
+            1254,
+            144,
+            1578
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "5.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            738,
+            1254,
+            1164,
+            1500
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1176,
+            1260,
+            1500,
+            1500
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2418,
+            1302,
+            3102,
+            1662
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3138,
+            1188,
+            3588,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1842,
+            1272,
+            1950,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3450,
+            1284,
+            3630,
+            1416
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2574,
+            1272,
+            2778,
+            1728
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3006,
+            1302,
+            3354,
+            1842
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3198,
+            1266,
+            3414,
+            1764
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            42,
+            1236,
+            156,
+            1542
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            348,
+            1278,
+            498,
+            1458
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "6.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            588,
+            1248,
+            1068,
+            1524
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1068,
+            1260,
+            1458,
+            1536
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1836,
+            1272,
+            1944,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2406,
+            1296,
+            3090,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3144,
+            1182,
+            3516,
+            1446
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3492,
+            1260,
+            3834,
+            1482
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2700,
+            1266,
+            2898,
+            1746
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3198,
+            1284,
+            3384,
+            1842
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3048,
+            1242,
+            3126,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            24,
+            1224,
+            138,
+            1554
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            426,
+            1278,
+            504,
+            1458
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "6.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            390,
+            1248,
+            942,
+            1560
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            882,
+            1254,
+            1380,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1830,
+            1260,
+            1920,
+            1338
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2388,
+            1290,
+            2928,
+            1656
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3114,
+            1176,
+            3612,
+            1428
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2862,
+            1254,
+            3006,
+            1374
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3054,
+            1260,
+            3270,
+            1728
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3324,
+            1308,
+            3684,
+            1872
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2850,
+            1260,
+            3036,
+            1794
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "6.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            138,
+            1254,
+            810,
+            1626
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            624,
+            1278,
+            1326,
+            1680
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2364,
+            1296,
+            3000,
+            1626
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3150,
+            1182,
+            3600,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1842,
+            1272,
+            1908,
+            1338
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1182,
+            1248,
+            1398,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3540,
+            1296,
+            3834,
+            1422
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2934,
+            1254,
+            3006,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3006,
+            1248,
+            3096,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2940,
+            1278,
+            3240,
+            1770
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3528,
+            1302,
+            3780,
+            1890
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            30,
+            1248,
+            162,
+            1572
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "7.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2346,
+            1296,
+            2868,
+            1620
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            210,
+            1260,
+            1212,
+            1788
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1248,
+            624,
+            1674
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1146,
+            1248,
+            1362,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1776,
+            1260,
+            1884,
+            1326
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3144,
+            1182,
+            3654,
+            1452
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3450,
+            1308,
+            3672,
+            1518
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2844,
+            1242,
+            2976,
+            1674
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3168,
+            1278,
+            3348,
+            1788
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3678,
+            1290,
+            3840,
+            1884
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "7.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1242,
+            714,
+            1968
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            990,
+            1266,
+            1290,
+            1464
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2304,
+            1290,
+            2826,
+            1578
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3120,
+            1176,
+            3570,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2568,
+            1284,
+            2676,
+            1368
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1770,
+            1260,
+            1872,
+            1338
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2568,
+            1326,
+            2718,
+            1704
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3450,
+            1248,
+            3744,
+            1788
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2868,
+            1248,
+            2964,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2718,
+            1248,
+            2790,
+            1356
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "8.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            768,
+            1242,
+            1182,
+            1500
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2256,
+            1302,
+            2688,
+            1524
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3132,
+            1182,
+            3588,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1770,
+            1260,
+            1842,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1302,
+            1266,
+            1386,
+            1326
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1230,
+            162,
+            1476
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            138,
+            1284,
+            294,
+            1572
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2298,
+            1272,
+            2514,
+            1692
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2910,
+            1248,
+            3018,
+            1494
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2832,
+            1242,
+            2916,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3714,
+            1440,
+            3840,
+            1770
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "8.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            606,
+            1248,
+            1104,
+            1536
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2274,
+            1290,
+            2622,
+            1518
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3090,
+            1176,
+            3600,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1758,
+            1254,
+            1836,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1530,
+            1248,
+            1602,
+            1314
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1458,
+            1254,
+            1530,
+            1320
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1302,
+            1248,
+            1386,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1230,
+            186,
+            1482
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2196,
+            1254,
+            2340,
+            1680
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            174,
+            1248,
+            318,
+            1566
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2838,
+            1254,
+            2916,
+            1416
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2970,
+            1260,
+            3060,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2748,
+            1266,
+            2826,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1308,
+            1254,
+            1356,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1374,
+            1254,
+            1404,
+            1320
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3060,
+            1284,
+            3144,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3006,
+            1284,
+            3090,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3138,
+            1284,
+            3222,
+            1422
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            1518,
+            1104,
+            1590,
+            1170
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "9.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1230,
+            642,
+            1758
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2136,
+            1284,
+            2412,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3168,
+            1188,
+            3600,
+            1416
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1920,
+            1254,
+            2070,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2994,
+            1266,
+            3096,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2796,
+            1266,
+            2880,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2700,
+            1272,
+            2790,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1260,
+            1278,
+            1320,
+            1374
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "10.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1224,
+            366,
+            1734
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2070,
+            1278,
+            2382,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3384,
+            1458,
+            3840,
+            2112
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3168,
+            1182,
+            3624,
+            1416
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1866,
+            1290,
+            1980,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1746,
+            1278,
+            1824,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1608,
+            1278,
+            1686,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1488,
+            1278,
+            1548,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1374,
+            1278,
+            1452,
+            1332
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1854,
+            1296,
+            1986,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3006,
+            1260,
+            3102,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2832,
+            1260,
+            2904,
+            1416
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2718,
+            1266,
+            2790,
+            1416
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2184,
+            1290,
+            2268,
+            1446
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            348,
+            1260,
+            480,
+            1560
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "10.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            3186,
+            1134,
+            3612,
+            1440
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2040,
+            1260,
+            2322,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1254,
+            1248,
+            1356,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            918,
+            1260,
+            1020,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1236,
+            324,
+            1470
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3180,
+            1122,
+            3840,
+            2070
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1728,
+            1254,
+            1812,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1764,
+            1272,
+            1890,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1482,
+            1254,
+            1554,
+            1326
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1428,
+            1260,
+            1506,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1350,
+            1254,
+            1434,
+            1332
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1740,
+            1260,
+            1944,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3012,
+            1302,
+            3108,
+            1488
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            378,
+            1278,
+            504,
+            1560
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2760,
+            1290,
+            2838,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2676,
+            1272,
+            2754,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1194,
+            1242,
+            1242,
+            1338
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1278,
+            1242,
+            1332,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1338,
+            1242,
+            1386,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1530,
+            1242,
+            1572,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1500,
+            1242,
+            1542,
+            1332
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "10.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            3024,
+            1080,
+            3840,
+            2040
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2058,
+            1290,
+            2274,
+            1440
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1452,
+            1278,
+            1554,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1230,
+            1278,
+            1320,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            924,
+            1284,
+            1020,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1236,
+            300,
+            1464
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1710,
+            1290,
+            1824,
+            1404
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1752,
+            1392,
+            1848,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            444,
+            1284,
+            564,
+            1572
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3042,
+            1254,
+            3120,
+            1470
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "11.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2880,
+            1098,
+            3840,
+            2112
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2034,
+            1290,
+            2226,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1254,
+            300,
+            1476
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1638,
+            1302,
+            1824,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            462,
+            1290,
+            630,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            36,
+            1290,
+            162,
+            1668
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "11.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2760,
+            1122,
+            3834,
+            2028
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2010,
+            1290,
+            2202,
+            1416
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1452,
+            1284,
+            1554,
+            1356
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            912,
+            1284,
+            1026,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1608,
+            1284,
+            1686,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1404,
+            1284,
+            1464,
+            1344
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1626,
+            1308,
+            1782,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1434,
+            1362,
+            1602,
+            1578
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            516,
+            1266,
+            654,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            42,
+            1272,
+            240,
+            1692
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1122,
+            1296,
+            1212,
+            1410
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "11.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2670,
+            1140,
+            3840,
+            1890
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1986,
+            1290,
+            2160,
+            1404
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1482,
+            1284,
+            1572,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1398,
+            1290,
+            1488,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1584,
+            1290,
+            1686,
+            1350
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1584,
+            1290,
+            1710,
+            1620
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            114,
+            1296,
+            258,
+            1710
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            510,
+            1272,
+            654,
+            1608
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1248,
+            1350,
+            1398,
+            1542
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1242,
+            1296,
+            1332,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1128,
+            1296,
+            1188,
+            1410
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            1650,
+            1080,
+            1710,
+            1182
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "12.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2586,
+            1164,
+            3708,
+            1842
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1980,
+            1290,
+            2142,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1470,
+            1278,
+            1566,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1320,
+            1278,
+            1422,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            918,
+            1266,
+            1014,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1530,
+            1272,
+            1626,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1122,
+            1284,
+            1272,
+            1518
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            1512,
+            1290,
+            1650,
+            1644
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            522,
+            1278,
+            666,
+            1632
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            48,
+            1302,
+            324,
+            1740
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "12.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2502,
+            1170,
+            3456,
+            1758
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1968,
+            1290,
+            2100,
+            1392
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1668,
+            1278,
+            1758,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1452,
+            1260,
+            1524,
+            1338
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3378,
+            1176,
+            3780,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            906,
+            1284,
+            990,
+            1368
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            84,
+            1302,
+            306,
+            1788
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            450,
+            1302,
+            606,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            948,
+            1338,
+            1110,
+            1554
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1470,
+            1338,
+            1644,
+            1650
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3684,
+            1308,
+            3840,
+            1710
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "12.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2442,
+            1170,
+            3288,
+            1716
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1938,
+            1278,
+            2064,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            858,
+            1284,
+            1008,
+            1422
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1464,
+            1278,
+            1548,
+            1368
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1398,
+            1278,
+            1470,
+            1368
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3456,
+            1320,
+            3834,
+            1710
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            708,
+            1308,
+            900,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3462,
+            1308,
+            3684,
+            1704
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3252,
+            1290,
+            3336,
+            1488
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1338,
+            1320,
+            1476,
+            1674
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            408,
+            1278,
+            570,
+            1692
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            60,
+            1302,
+            258,
+            1836
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            1626,
+            1098,
+            1668,
+            1224
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "13.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2370,
+            1164,
+            3126,
+            1680
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1896,
+            1284,
+            2040,
+            1386
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1410,
+            1284,
+            1524,
+            1362
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            3318,
+            1290,
+            3594,
+            1662
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1200,
+            1248,
+            1320,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            312,
+            1260,
+            510,
+            1704
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1284,
+            240,
+            1866
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            882,
+            1266,
+            984,
+            1446
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            984,
+            1266,
+            1056,
+            1428
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            1632,
+            1098,
+            1692,
+            1212
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "13.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2334,
+            1170,
+            3024,
+            1656
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1896,
+            1290,
+            2022,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1392,
+            1278,
+            1476,
+            1368
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            3246,
+            1272,
+            3390,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1008,
+            1272,
+            1194,
+            1836
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            828,
+            1278,
+            918,
+            1452
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            444,
+            1308,
+            588,
+            1614
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            108,
+            1278,
+            360,
+            1800
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1332,
+            1278,
+            1374,
+            1356
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1266,
+            1272,
+            1302,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1218,
+            1272,
+            1260,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1158,
+            1278,
+            1200,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1110,
+            1278,
+            1152,
+            1356
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1074,
+            1278,
+            1110,
+            1356
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1038,
+            1278,
+            1074,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            990,
+            1278,
+            1032,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            954,
+            1278,
+            990,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            912,
+            1278,
+            954,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            870,
+            1278,
+            906,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            834,
+            1278,
+            870,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            792,
+            1278,
+            828,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            756,
+            1278,
+            792,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            714,
+            1278,
+            756,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            678,
+            1278,
+            714,
+            1350
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "13.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2286,
+            1182,
+            2874,
+            1602
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1374,
+            1290,
+            1440,
+            1374
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1872,
+            1290,
+            1980,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3120,
+            1290,
+            3330,
+            1596
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            300,
+            1440,
+            690,
+            1704
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            3480,
+            1290,
+            3582,
+            1512
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3150,
+            1290,
+            3276,
+            1512
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3024,
+            1290,
+            3114,
+            1482
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            750,
+            1272,
+            924,
+            1788
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            678,
+            1272,
+            792,
+            1770
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            444,
+            1308,
+            606,
+            1686
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1290,
+            204,
+            1914
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "14.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2250,
+            1176,
+            2790,
+            1584
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1848,
+            1290,
+            1968,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            702,
+            1266,
+            870,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1248,
+            1266,
+            1326,
+            1368
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1380,
+            1260,
+            1446,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1632,
+            1260,
+            1692,
+            1320
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            3072,
+            1266,
+            3222,
+            1566
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3594,
+            1254,
+            3732,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            390,
+            1248,
+            630,
+            1908
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "14.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2214,
+            1188,
+            2706,
+            1560
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1842,
+            1278,
+            1950,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1686,
+            1272,
+            1764,
+            1320
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            696,
+            1260,
+            840,
+            1344
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            3000,
+            1278,
+            3144,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3180,
+            1278,
+            3300,
+            1524
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3720,
+            1200,
+            3840,
+            1530
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            318,
+            1296,
+            600,
+            1884
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1236,
+            1236,
+            1290,
+            1350
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            1272,
+            768,
+            1404,
+            1020
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "14.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2166,
+            1170,
+            2640,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1818,
+            1278,
+            1938,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1662,
+            1254,
+            1734,
+            1326
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            618,
+            1248,
+            798,
+            1350
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2916,
+            1266,
+            3066,
+            1530
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3288,
+            1272,
+            3414,
+            1530
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            12,
+            1302,
+            384,
+            1842
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            1122,
+            702,
+            1290,
+            1266
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "15.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2124,
+            1182,
+            2568,
+            1530
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1656,
+            1254,
+            1740,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            552,
+            1248,
+            744,
+            1350
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2856,
+            1254,
+            2988,
+            1530
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3432,
+            1272,
+            3588,
+            1572
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "TrafficSign": [
+        {
+          "location": [
+            930,
+            582,
+            1152,
+            924
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "15.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2100,
+            1182,
+            2508,
+            1518
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1776,
+            1278,
+            1878,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1260,
+            1266,
+            1398,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1086,
+            1284,
+            1242,
+            1392
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2784,
+            1212,
+            2910,
+            1500
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3624,
+            1248,
+            3804,
+            1608
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "15.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2076,
+            1206,
+            2430,
+            1512
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            426,
+            1260,
+            654,
+            1368
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1008,
+            1290,
+            1218,
+            1458
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1770,
+            1302,
+            1860,
+            1362
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2724,
+            1272,
+            2844,
+            1506
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "16.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2040,
+            1206,
+            2388,
+            1506
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            384,
+            1272,
+            582,
+            1356
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            810,
+            1284,
+            1152,
+            1488
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1758,
+            1302,
+            1848,
+            1362
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2688,
+            1296,
+            2784,
+            1500
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "16.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2040,
+            1248,
+            2340,
+            1512
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2646,
+            1302,
+            2766,
+            1500
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "16.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2004,
+            1206,
+            2292,
+            1500
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            156,
+            1290,
+            522,
+            1590
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            480,
+            1296,
+            804,
+            1566
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2634,
+            1308,
+            2736,
+            1518
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "17.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2004,
+            1242,
+            2268,
+            1476
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            0,
+            1290,
+            450,
+            1710
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            852,
+            1308,
+            1182,
+            1482
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2604,
+            1314,
+            2724,
+            1488
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "17.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1974,
+            1230,
+            2244,
+            1488
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2556,
+            1302,
+            2688,
+            1494
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "17.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1974,
+            1248,
+            2202,
+            1470
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1722,
+            1290,
+            1806,
+            1362
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            402,
+            1362,
+            960,
+            1698
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2598,
+            1308,
+            2688,
+            1482
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "18.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1974,
+            1260,
+            2202,
+            1470
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1722,
+            1296,
+            1800,
+            1362
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2610,
+            1332,
+            2730,
+            1500
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "18.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1980,
+            1284,
+            2190,
+            1464
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1782,
+            1308,
+            1848,
+            1362
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2604,
+            1314,
+            2700,
+            1488
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "18.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1974,
+            1278,
+            2184,
+            1458
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2580,
+            1308,
+            2700,
+            1512
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "19.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1974,
+            1260,
+            2190,
+            1458
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2598,
+            1308,
+            2682,
+            1506
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "19.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1986,
+            1272,
+            2184,
+            1452
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2610,
+            1302,
+            2910,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1734,
+            1290,
+            1806,
+            1350
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1248,
+            1218,
+            1368,
+            1338
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2610,
+            1308,
+            2682,
+            1506
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "19.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            2004,
+            1260,
+            2190,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1782,
+            1260,
+            1848,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1692,
+            1260,
+            1776,
+            1344
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1248,
+            1260,
+            1440,
+            1470
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2622,
+            1308,
+            2754,
+            1506
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "20.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            960,
+            1290,
+            1458,
+            1632
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2010,
+            1284,
+            2190,
+            1428
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2640,
+            1302,
+            3174,
+            1440
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2658,
+            1302,
+            2760,
+            1512
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "20.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            0,
+            1278,
+            1242,
+            2004
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            2004,
+            1254,
+            2190,
+            1416
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2670,
+            1308,
+            2772,
+            1482
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "20.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            804,
+            1302,
+            1176,
+            1548
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1980,
+            1248,
+            2142,
+            1398
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2646,
+            1326,
+            2742,
+            1488
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "21.0": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1968,
+            1242,
+            2106,
+            1398
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1224,
+            1254,
+            1452,
+            1416
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            60,
+            1314,
+            840,
+            1680
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2664,
+            1308,
+            2742,
+            1488
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "21.333": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            1944,
+            1242,
+            2106,
+            1386
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1734,
+            1236,
+            1836,
+            1332
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1518,
+            1236,
+            1608,
+            1302
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1410,
+            1236,
+            1500,
+            1290
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1128,
+            1248,
+            1308,
+            1410
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            990,
+            1266,
+            1170,
+            1488
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            126,
+            1266,
+            306,
+            1362
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2652,
+            1296,
+            2766,
+            1476
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            3624,
+            1242,
+            3732,
+            1410
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "21.667": {
+    "boxes": {
+      "Vehicle": [
+        {
+          "location": [
+            348,
+            1224,
+            1056,
+            1668
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1944,
+            1242,
+            2076,
+            1380
+          ],
+          "confidence": 1.0
+        },
+        {
+          "location": [
+            1734,
+            1242,
+            1830,
+            1326
+          ],
+          "confidence": 1.0
+        }
+      ],
+      "Person": [
+        {
+          "location": [
+            2652,
+            1248,
+            2742,
+            1464
+          ],
+          "confidence": 1.0
+        }
+      ]
+    }
+  }
+}
