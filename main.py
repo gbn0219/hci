@@ -1,6 +1,6 @@
 import time
-from hud_interface.Layout import Layout, Widget, LinearLayout, LinearLayoutWidget
-from hud_interface.request import post_request
+from src.hud_interface.Layout import Layout, Widget, LinearLayout, LinearLayoutWidget
+from src.hud_interface.request import post_request
 
 def main():
     timestamp = time.time()
