@@ -1,0 +1,139 @@
+{
+    "timestamp": 1716892327.987299,
+    "channel": "HUD",
+    "GridLayout": {
+        "row-num": 18,
+        "col-num": 32,
+        "row-height": 60,
+        "col-width": 60,
+        "margin": [
+            0,
+            0
+        ],
+        "vertical-compact": false,
+        "horizontal-compact": false,
+        "widgets": [
+            {
+                "type": "Widget",
+                "name": "Speed",
+                "x": 15,
+                "y": 14,
+                "width": "2",
+                "height": "2",
+                "visible": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "BatteryLife",
+                "x": 8,
+                "y": 16,
+                "width": "1",
+                "height": "1",
+                "color": "",
+                "visible": true,
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "SpeedLimit",
+                "x": 11,
+                "y": 16,
+                "width": "1",
+                "height": "1",
+                "visible": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "unique_id": "GearD",
+                "x": 13,
+                "y": 16,
+                "width": "1",
+                "height": "1",
+                "color": "",
+                "visible": true,
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "Plan",
+                "x": 8,
+                "y": 12,
+                "width": "1",
+                "height": "3",
+                "visibility": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "Navigation",
+                "x": 10,
+                "y": 13,
+                "width": "3",
+                "height": "1",
+                "visibility": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "EndPoint",
+                "x": 10,
+                "y": 14,
+                "width": "3",
+                "height": "1",
+                "visibility": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "Left",
+                "x": 18,
+                "y": 14,
+                "width": "1",
+                "height": "1",
+                "visibility": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "Right",
+                "x": 19,
+                "y": 14,
+                "width": "1",
+                "height": "1",
+                "visibility": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "IndicatorLight",
+                "x": 20,
+                "y": 14,
+                "width": "5",
+                "height": "1",
+                "visibility": true,
+                "color": "",
+                "motion": 0
+            },
+            {
+                "type": "Widget",
+                "name": "WarningLight",
+                "x": 18,
+                "y": 16,
+                "width": "7",
+                "height": "1",
+                "visibility": true,
+                "color": "",
+                "motion": 0
+            }
+        ]
+    }
+}
