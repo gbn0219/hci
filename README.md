@@ -14,7 +14,6 @@ HCI项目是一个智能汽车HUD（平视显示器）界面管理系统，结�
 
 #### 2. 计算机视觉模块
 - **YOLO检测模块** (`src/yolo/`) - 基于Ultralytics YOLO的目标检测，支持实时物体识别
-- **VLM模块** (`src/vlm/`) - 视觉语言模型集成，使用阿里云Qwen-VL模型进行高级视觉理解
 
 #### 3. 数据处理模块
 - 视频帧插值处理 - 实现关键帧检测与帧间插值
@@ -75,33 +74,6 @@ else:
 - **模型选择**：使用YOLOv11n预训练模型，平衡精度与速度
 - **检测类别**：支持车辆、行人、交通标志等6个关键类别
 - **性能优化**：每5帧进行一次完整检测，显著降低计算开销
-
-#### VLM视觉语言模型
-- **模型集成**：集成阿里云Qwen-VL模型进行高级视觉理解
-- **智能检测**：能够理解复杂场景，识别车辆、行人、交通标志等
-- **重试机制**：内置3次重试机制，提高API调用稳定性
-
-```python
-# VLM检测流程
-def detect_frame(self, frame, frame_number, timestamp_s):
-    # 图像预处理和编码
-    base64_image = self.encode_frame_to_base64(frame)
-    
-    # API调用与重试机制
-    for attempt in range(max_retries):
-        try:
-            response = self.client.chat.completions.create(
-                model="qwen-vl-max",
-                messages=[...],
-                timeout=30
-            )
-            # 解析响应并处理检测结果
-            raw_data = self.parse_llm_response(content)
-            break
-        except Exception as e:
-            # 重试逻辑
-            pass
-```
 
 #### 网格化处理系统
 - **网格划分**：将视频帧划分为32×18的网格系统
@@ -197,13 +169,12 @@ if group.is_warning and group.blocking_obstacle_rect:
   - `opencv-python` - 图像处理和视频操作
   - `numpy` - 数值计算
   - `requests` - HTTP通信
-  - `openai` - VLM模型调用（可选）
 
 ### 快速开始
 
 1. **安装依赖**
 ```bash
-pip install ultralytics opencv-python numpy requests openai
+pip install ultralytics opencv-python numpy requests
 ```
 
 2. **运行基础演示**
@@ -218,11 +189,6 @@ from src.yolo.run import VideoInterpolationProcessor
 # 使用YOLO进行视频处理
 processor = VideoInterpolationProcessor("yolo11n.pt")
 processor.process("input.mp4", "output.mp4", "hmi-api.json")
-
-# 使用VLM进行高级视觉理解（需要API密钥）
-from src.vlm.api import VideoInterpolationProcessor as VLMProcessor
-vlm_processor = VLMProcessor(api_key="your-api-key")
-vlm_processor.process_video_with_interpolation(save_dir, "input.mp4", "output.mp4", 10)
 ```
 
 ### 配置文件说明
@@ -340,7 +306,7 @@ if group.target_visible == True and not group.visible:
 
 ## 项目优势
 
-1. **技术先进性**：结合了最新的目标检测、VLM和界面优化技术
+1. **技术先进性**：结合了最新的目标检测和界面优化技术
 2. **实用性**：经过优化的算法可直接应用于实际产品
 3. **可扩展性**：模块化设计支持功能扩展和定制
 4. **性能优化**：针对实时应用场景进行了深度优化
@@ -583,6 +549,24 @@ layout_data = layout.get_data()  # 获取完整布局数据
       "boxes": {
         "car": [
           {
+            "location": [21, 11, 30, 16],
+            "confidence": 0.9260563254356384
+          }
+        ],
+        "person": [
+          {
+            "location": [14, 10, 15, 13],
+            "confidence": 0.6496053338050842
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+**说明**：
+- 视频信息：1280x720分辨率，30FPS，30秒时长
             "location": [21, 11, 30, 16],
             "confidence": 0.9260563254356384
           }
